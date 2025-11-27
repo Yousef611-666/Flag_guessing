@@ -1,0 +1,10 @@
+Japan|White background|Red circle in the center|No other symbols or colors
+Canada|Two vertical red bands|White square in the center|Red maple leaf in the middle
+Brazil|Green background|Yellow diamond shape|Blue globe with stars and banner
+France|Three vertical stripes|Blue, white, and red from left to right|No emblem or symbol
+Germany|Three horizontal stripes|Black on top, red in middle, gold at bottom|No symbols
+Italy|Three vertical stripes|Green, white, and red from left to right|No emblem
+India|Three horizontal stripes|Orange, white, green|Blue wheel (Ashoka Chakra) in center
+United States|Red and white stripes|Blue rectangle with white stars|13 stripes and 50 stars
+Mexico|Three vertical stripes|Green, white, and red|Coat of arms with eagle in the center
+United Kingdom|Red and white crosses|Blue background|Diagonal and straight crosses combined
